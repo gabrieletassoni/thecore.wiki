@@ -7,9 +7,9 @@ rails plugin new gemname -T --full -m 'https://raw.githubusercontent.com/gabriel
 
 ~~Then add all the models you need and run the generator:~~
 
-```shell
-~~rails g thecorize_plugin $(basename $(pwd)) [-g gitserver]~~
-```
+~~```shell
+rails g thecorize_plugin $(basename $(pwd)) [-g gitserver]
+```~~
 
 ~~The -g switch is completely optional.~~
 
