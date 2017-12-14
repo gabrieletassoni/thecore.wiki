@@ -1,7 +1,7 @@
 Just use the template system provided by rails, it must point to the template file created by me that can reside even on the web
 
 ```shell
-rails plugin new gemname -T --full -m 'https://www.taris.it/thecore_bins/new_thecore_plugin.rb'
+rails plugin new gemname -T --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
 ```
 
 Then add all the models you need and run the generator:
