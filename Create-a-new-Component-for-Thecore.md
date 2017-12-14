@@ -3,7 +3,7 @@ Just use the template system provided by rails, it must point to the template fi
 ```shell
 rails plugin new gemname -T --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
 ```
-**Must find a way to run this thecorize, in engines without dummy test it's not working.**
+**Must find a way to run this thecorize, in engines without dummy test folder, because it's not working.**
 
 ~~Then add all the models you need and run the generator:~~
 
