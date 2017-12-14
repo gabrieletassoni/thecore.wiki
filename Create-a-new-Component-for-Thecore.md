@@ -3,15 +3,16 @@ Just use the template system provided by rails, it must point to the template fi
 ```shell
 rails plugin new gemname -T --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
 ```
+**Must find a way to run this thecorize, in engines without dummy test it's not working.**
 
-Then add all the models you need and run the generator:
+~~Then add all the models you need and run the generator:~~
 
 ```shell
-rails g thecorize_plugin $(basename $(pwd)) [-g gitserver]
+~~rails g thecorize_plugin $(basename $(pwd)) [-g gitserver]~~
 ```
 
-The -g switch is completely optional.
+~~The -g switch is completely optional.~~
 
-Replacing gitserver with the full URL to git server.
+~~Replacing gitserver with the full URL to git server.~~
 
-If you add other models, you can rerun the generator as many times you need.
+~~If you add other models, you can rerun the generator as many times you need.~~
