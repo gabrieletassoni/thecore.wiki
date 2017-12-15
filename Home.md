@@ -1,10 +1,10 @@
 # Thecore Specific articles
 
 * [Create a Thecore enabled RoR app](Create-a-Thecore-based-RoR-app)
-	* Lovable
-	* Ciao
-	* Prova
 * [Create a Thecore enabled Component](Create-a-new-Component-for-Thecore)
+	* [Create a rails_admin Custom Root Action](Create-rails_admin-Custom-Root-Action)
+	* [Prova](Prova)
+	* Prova
 
 # Useful Articles
 
