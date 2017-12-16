@@ -4,7 +4,24 @@ Always keep in mind **The Mantra**: _if the **Atomic Component** is present, it'
 So, please, repeat with me: 
 > if the **Atomic Component** is present, it'll do its job, otherwise, _no malfunctions are allowed_.
 
-### Depends on Thecore
+***All of these Guidelines are performed by [Thecorize App Generator](https://github.com/gabrieletassoni/thecore/blob/master/lib/generators/thecore/thecorize_app/thecorize_app_generator.rb), [Thecorize Plugin Generator](https://github.com/gabrieletassoni/thecore/blob/master/lib/generators/thecore/thecorize_plugin/thecorize_plugin_generator.rb) and [Thecorize Models Generator](https://github.com/gabrieletassoni/thecore/blob/master/lib/generators/thecore/thecorize_models/thecorize_models_generator.rb)
+
+### RoR WebApp
+It's just a container, and maust be kept as slimmer as you can, ideally just adding the _Atomic Components_ dependencies inside it's Gemfile
+#### Remove index file
+To be sure your application will serve the right content
+
+### Dependency on Thecore
 Put the dependency inside your _Atomic Component_'s gemspec file:
 
 `s.add_dependency 'thecore', '~> 1.2'` 
+
+### Migrations
+If your _Atomic Component_ has models, it surely has migrations, that must be fully contained inside the Component, in Ruby there's a way to append migrations to the main app's ones, so you don't have to copy them into the RoR WebApp, that must be 
+    initializer :append_migrations do |app|
+      unless app.root.to_s == root.to_s
+        config.paths["db/migrate"].expanded.each do |expanded_path|
+          app.config.paths["db/migrate"] << expanded_path
+        end
+      end
+    end
