@@ -6,6 +6,5 @@ So, please, repeat with me:
 
 ### Depends on Thecore
 Put the dependency inside your _Atomic Component_'s gemspec file:
-`ruby
-s.add_dependency 'thecore', '~> 1.2'
-` 
+
+`s.add_dependency 'thecore', '~> 1.2'` 
