@@ -15,6 +15,7 @@ To be sure your application will serve the right content by removing the index f
  * Add `//= require thecore to application.js` before //= require_tree .
 #### Protect from Forgery
 Since **Thecore** base _Component_ is focused toward security and already delves with protection from forgery in the way most suitable for all the _Atomic Components_, you can safely remove from application controller the  `protect_from_forgery with: :exception` bit.
+### Turn an engine into an _Atomic Component_
 #### Dependency on Thecore
 Put this dependency inside your _Atomic Component_'s gemspec file: `s.add_dependency 'thecore', '~> 1.2'` 
 #### Make migrations usable into main app
