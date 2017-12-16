@@ -33,7 +33,7 @@ In Ruby there's a way to append migrations to the main app's ones from inside th
 ### Abilities
 **Thecore** has _Authentication_ and _Authorization_ mechanisms built-in. Your _Atomic Component_ doesn't need to deal with CanCanCan directly, it can just define the Abilites needed just by this Component (Remember **The Mantra**).
 
-To do so, you can use concerns (how much do I love concerns) to inject this _Atomic Component_ abilites into the WebApp ones, just create a file inside config/initializers called `abilities_\[component_name\]_concern.rb` with a content like this one:
+To do so, you can use concerns (how much do I love concerns) to inject this _Atomic Component_ abilites into the WebApp ones, just create a file inside config/initializers called `abilities_[component_name]_concern.rb` with a content like this one:
 ```ruby
 require 'active_support/concern'
 module #{@name.classify}AbilitiesConcern
