@@ -4,4 +4,8 @@ Always keep in mind **The Mantra**: _if the **Atomic Component** is present, it'
 So, please, repeat with me: 
 > if the **Atomic Component** is present, it'll do its job, otherwise, _no malfunctions are allowed_.
 
-### <a name="tith"></a>This is the Heading
+### Depends on Thecore
+Put the dependency inside your _Atomic Component_'s gemspec file:
+`ruby
+s.add_dependency 'thecore', '~> 1.2'
+` 
