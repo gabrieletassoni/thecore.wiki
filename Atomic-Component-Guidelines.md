@@ -15,9 +15,9 @@ To be sure your application will serve the right content by removing the index f
  * Add `//= require thecore to application.js` before //= require_tree .
 #### Protect from Forgery
 Since **Thecore** base _Component_ is focused toward security and already delves with protection from forgery in the way most suitable for all the _Atomic Components_, you can safely remove from application controller the  `protect_from_forgery with: :exception` bit.
-### Dependency on Thecore
+#### Dependency on Thecore
 Put this dependency inside your _Atomic Component_'s gemspec file: `s.add_dependency 'thecore', '~> 1.2'` 
-### Make migrations usable into main app
+#### Make migrations usable into main app
 If your _Atomic Component_ has models, _it surely has migrations_. Thanks to **The Mantra** you already know that they must be fully contained inside the Component itself. You never ever have to _generate_ content in the main WebApp, because if you need to remove the Component, these can lead to errors on new installations of your App.
 
 In Ruby there's a way to append migrations to the main app's ones from inside the engine, so you don't have to copy them into the RoR WebApp. You can do this by adding this bit of code to the `class Engine < ::Rails::Engine` of your _Atomic Component_ (located at `lib/[component_name]/engine.rb`)
@@ -30,11 +30,36 @@ In Ruby there's a way to append migrations to the main app's ones from inside th
       end
     end
 ```
-### Require _Atomic Components_
+#### Require _Atomic Components_
 Add to `lib/[component_name].rb` the requirements for the _Atomic Components_ on which it depends, thus you can at least add `require "thecore"` at the top of the file. 
-### Abilities
+#### Deal with Initialization process
+Some of the libs added here, can have code that must be run after the initialization process is completed, to do so, you can add a file, in `config/initializers/` called [component_name]_after_initialize.rb with a content like:
+```ruby
+Rails.application.configure do
+  config.after_initialize do
+    # Here you can put the code you are sure it needs a fully initialized App to function
+  end
+end
+
+```
+Usually it's best practice to create concerns inside the `lib/` directory and reference them inside this after_initialize bit like so: `User.send(:include, UserModelConcern)`
+
+**As a general mean, it's always better to put inside the after_initialize bit all the concerns that deal with models present in other _Atomic Components_**.
+
+This because of **The Mantra**, and _Atomic Component_ must be **self contained**, thus, if you need to add functions to models defined in another _Atomic Component_ you are not allowed to modify that other _Atomic Component_, but you can add new functions to that, existing, model, using concerns and the after_initialize management.
+
+#### Roles and Abilites
 **Thecore** has _Authentication_ and _Authorization_ mechanisms built-in. Your _Atomic Component_ doesn't need to deal with CanCanCan directly, it can just define the Abilites needed just by this Component (Remember **The Mantra**).
 
+You can add ROLES needed by this _Atomic Component_ inside a file in `lib/`  that could be called [component_name]_roles.rb, with a content like:
+```ruby
+ROLES << :administratives
+ROLES << :production_managers
+ROLES << :site_manager
+ROLES << :drivers
+ROLES << :workers
+```
+These ROLES are made available to the Abilites file described below.
 To do so, you can use concerns (how much do I love concerns) to inject this _Atomic Component_ abilites into the WebApp ones, just create a file inside `libs/` called `abilities_[component_name]_concern.rb` with a content like this one:
 ```ruby
 require 'active_support/concern'
