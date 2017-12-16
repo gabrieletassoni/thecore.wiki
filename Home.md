@@ -5,6 +5,7 @@
 	* [Create a rails_admin Custom Root Action](Create-rails_admin-Custom-Root-Action)
 	* [Atomic Components Guidelines](Atomic_Component_Guidelines):
 		* [Self Contained](Atomic-Component-Guidelines#self-contained)
+			* [The Mantra](Atomic-Component-Guidelines#self-contained) 
 		* [Modify RoR WebApp](Atomic-Component-Guidelines#ror-webapp)
 			* [Remove index file](Atomic-Component-Guidelines#remove-index-file)
 			* [Manage Assets](Atomic-Component-Guidelines#assets)
@@ -14,9 +15,14 @@
 			* [Make migrations usable into main app](Atomic-Component-Guidelines#make-migrations-usable-into-main-app)
 			* [Require Atomic Components](Atomic-Component-Guidelines#require-atomic-components)
 			* [Deal with Initialization process](Atomic-Component-Guidelines#deal-with-initialization-process)
-
+			* [Roles and Abilites](Atomic-Component-Guidelines#roles-and-abilities)
+			* [Thecorize all the models in this Atomic Component](Atomic-Component-Guidelines#thecorizing-all-the-models)
+				* [ApplicationRecord](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#applicationrecord)
+				* [Add rails_admin declaration](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#add-rails_admin-declaration)
+				* [Manage Belongs To Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-belongs-to-associations)
+				* [Manage Has Many Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-has-many-associations)
+				* [Manage Has Many Through Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-has-many-through-associations)
+				* [Manage Polymorphic Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-polymorphic-associations)
 # Useful Articles
-
-[rails_admin Notes](rails_admin-Notes)
-
-[Useful Commands](Useful-Commands)
+ * [rails_admin Notes](rails_admin-Notes)
+ * [Useful Commands](Useful-Commands)
