@@ -18,7 +18,7 @@ Since **Thecore** base _Component_ is focused toward security and already delves
 ### Dependency on Thecore
 Put this dependency inside your _Atomic Component_'s gemspec file: `s.add_dependency 'thecore', '~> 1.2'` 
 ### Migrations
-If your _Atomic Component_ has models, _it surely has migrations_. Thtanks to **The Mantra** you already know that they must be fully contained inside the Component itself. You never ever have to _generate_ content in the main WebApp, because if you need to remove the Component, these can lead to errors on new installations of your App.
+If your _Atomic Component_ has models, _it surely has migrations_. Thanks to **The Mantra** you already know that they must be fully contained inside the Component itself. You never ever have to _generate_ content in the main WebApp, because if you need to remove the Component, these can lead to errors on new installations of your App.
 
 In Ruby there's a way to append migrations to the main app's ones from inside the engine, so you don't have to copy them into the RoR WebApp. You can do this by adding this bit of code to the `class Engine < ::Rails::Engine` of your _Atomic Component_ (located at `lib/[component_name]/engine.rb`)
 ```ruby
