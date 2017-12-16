@@ -84,5 +84,15 @@ TheCoreAbilities.send(:include, #{@name.classify}AbilitiesConcern)
 ```
 Remember to replace #{@name.classify} with something like ComponentName and #{@name} with component_name.
 > Remember that all of these changes are automatically made by these [script templates](https://github.com/gabrieletassoni/thecore_thor_scripts).
+### Thecorizing all the models
+These steps are performed by its specific [task](https://github.com/gabrieletassoni/thecore/blob/master/lib/generators/thecore/thecorize_models/thecorize_models_generator.rb). You just have to create, using the default `rails g model` command, all the models you need.
+> **it will be easier if you specify all the fields directly on the command line**
+This way you need to write less code.
+#### ApplicationRecord
+#### Add rails_admin declaration
+#### Manage Belongs To Associations
+#### Manage Has Many Associations
+#### Manage Has Many Through Associations
+#### Manage Polymorphic Associations
 ### Share
 Whenever you complete an _Atomic Component_, you can git it and upload to Github, don't you think?
