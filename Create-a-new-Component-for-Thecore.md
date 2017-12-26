@@ -1,16 +1,19 @@
 Just use the template system provided by rails, it must point to the template file created by me that can reside even on the web
 
 ```shell
-echo "Please enter plugin name:";read GEMNAME;rm -rf "$GEMNAME"; rails plugin new "$GEMNAME" -T --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
+echo "Please enter plugin name:";read GEMNAME;rm -rf "$GEMNAME"; rails plugin new "$GEMNAME" --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
 ```
-**Must find a way to run this thecorize, in engines without dummy test folder, because it's not working.**
 
-~~Then add all the models you need and run the generator:~~
+h2. After creation
 
-~~rails g thecorize_plugin $(basename $(pwd)) [-g gitserver]~~
+Then add all the models you need and run the generator:
 
-~~The -g switch is completely optional.~~
+```shell
+rails g thecore:thecorize_models $(basename $(pwd)) [-g gitserver]
+```
 
-~~Replacing gitserver with the full URL to git server.~~
+The -g switch is completely optional.
 
-~~If you add other models, you can rerun the generator as many times you need.~~
+Replacing gitserver with the full URL to git server.
+
+If you add other models, you can rerun the generator as many times you need.
