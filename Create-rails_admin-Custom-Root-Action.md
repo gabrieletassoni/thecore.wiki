@@ -6,14 +6,13 @@ echo "Please enter plugin name without rails_admin_ part:";read GEMNAME;rm -rf "
 
 Dopo di ciò, potete thecorizare il plugin (*Hmmmm, in realtà non funziona, devo rimuovere la dipendenza da rails di questo generator (farlo diventare uno script thor toutcourt? Forse, perchè i plugin di rails_admin non hanno test env e altre amenità, quindi deve funzionare a prescindere*).
 
-<pre>
+```shell
 rails g thecorize_plugin $(basename $(pwd))
-</pre>
+```
 
 Se volete creare una action generica, non legata a un record, basta aggiungere alla <yourgemname>.rb in lib directory:
 
-<pre>
-
+```ruby
         register_instance_option :object_level do
           false
         end
@@ -52,11 +51,11 @@ Se volete creare una action generica, non legata a un record, basta aggiungere a
         register_instance_option :pjax? do
           true
         end
-</pre>
+```
 
 Ovviamente per tutti sarà meglio definire un controller che risponda alle chiamate della action:
 
-<pre>
+```ruby
        register_instance_option :controller do
           Proc.new do # In modo che venga valutata ogni volta che viene chiamata
             if request.xhr? # Nel caso si voglia usare anche una interazione javascript
@@ -64,4 +63,4 @@ Ovviamente per tutti sarà meglio definire un controller che risponda alle chiam
             end
           end
         end
-</pre>
+```
