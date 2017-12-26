@@ -1,8 +1,8 @@
 h1. Create rails_admin Custom Action
 
-<pre>
+```shell
 echo "Please enter plugin name without rails_admin_ part:";read GEMNAME;rm -rf "rails_admin_$GEMNAME"; rails plugin new "rails_admin_$GEMNAME"  -O -S -J --full -m 'https://gist.github.com/bbenezech/1621146/raw/5268788e715397bf476c83d76d335f152095e659/rails_admin_action_creator'
-</pre>
+```
 
 Dopo di ciò, potete thecorizare il plugin (*Hmmmm, in realtà non funziona, devo rimuovere la dipendenza da rails di questo generator (farlo diventare uno script thor toutcourt? Forse, perchè i plugin di rails_admin non hanno test env e altre amenità, quindi deve funzionare a prescindere*).
 
