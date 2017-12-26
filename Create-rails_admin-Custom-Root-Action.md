@@ -1,4 +1,4 @@
-h1. Create rails_admin Custom Action
+
 
 ```shell
 echo "Please enter plugin name without rails_admin_ part:";read GEMNAME;rm -rf "rails_admin_$GEMNAME"; rails plugin new "rails_admin_$GEMNAME"  -O -S -J --full -m 'https://gist.github.com/bbenezech/1621146/raw/5268788e715397bf476c83d76d335f152095e659/rails_admin_action_creator'
