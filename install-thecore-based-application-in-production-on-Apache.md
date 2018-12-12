@@ -126,7 +126,7 @@ CURGEMSET=$(cat $CURDIR/.ruby-gemset)
 PASSENGERRUBY="$HOME/.rvm/gems/$CURRUBYVER@$CURGEMSET/wrappers/ruby"
 cat <<EOM | sudo tee /etc/apache2/sites-available/$APPNAME.conf
 <VirtualHost *:443>
-	ServerName $RAILSURL
+    ServerName $RAILSURL
     Alias /$APPNAME $CURDIR/public
     <Location /$APPNAME>
             PassengerBaseURI /$APPNAME
