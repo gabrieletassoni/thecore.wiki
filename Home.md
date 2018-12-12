@@ -23,6 +23,10 @@
 				* [Manage Has Many Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-has-many-associations)
 				* [Manage Has Many Through Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-has-many-through-associations)
 				* [Manage Polymorphic Associations](https://github.com/gabrieletassoni/thecore/wiki/Atomic-Component-Guidelines#manage-polymorphic-associations)
+
+# Production
+ * [Install a thecore based application in production on Apache](install-thecore-based-application-in-production-on-Apache)
+
 # Useful Articles
  * [rails_admin Notes](rails_admin-Notes)
  * [Useful Commands](Useful-Commands)
