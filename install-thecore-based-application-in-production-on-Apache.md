@@ -61,9 +61,9 @@ production:
 EOM
 ```
 
-## Bancolini gem repository
+## gem repository
 
-Please be sure that the BAncolini Gem Repository is installed:
+Please be sure that the Gem Repository is installed:
 
 ```shell
 while [[ $GEMURL == '' ]]
@@ -82,8 +82,8 @@ do
 done 
 
 CREDENTIALS="$(urlencode $USERNAME):$(urlencode $PASSWORD)"
-gem sources -a "http://$CREDENTIALS@$GEMURL/gems/"
-bundle config test.bancolini.com $CREDENTIALS
+gem sources -a "https://$CREDENTIALS@$GEMURL/gems/"
+bundle config $GEMURL $CREDENTIALS
 ```
 
 Take care of the username and password part, they must be separately cgi escaped or urlencoded (https://www.url-encode-decode.com/).
@@ -117,7 +117,7 @@ Create a file named as the Thecore App you would like to install:
 ```shell
 while [[ $RAILSURL == '' ]]
 do
-    read -p "Please provide the base url of which this app will be a subdomain (i.e. https://test.bancolini.com):" RAILSURL
+    read -p "Please provide the base url of which this app will be a subdomain (i.e. https://www.taris.it):" RAILSURL
 done 
 
 CURDIR=$(pwd)
