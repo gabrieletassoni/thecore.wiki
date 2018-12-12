@@ -45,6 +45,22 @@ sudo -u postgres -- psql -c "grant all privileges on database $APPNAME to $APPNA
 
 This creates the user, asking twice for the password, then creates the production db, granting privileged permissions on it.
 
+### Configure the webapp database
+
+```shell
+cat <<EOM | tee config/database.yml
+production:
+  adapter: postgresql
+  encoding: unicode
+  # For details on connection pooling, see Rails configuration guide
+  # http://guides.rubyonrails.org/configuring.html#database-pooling
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  database: $APPNAME
+  username: $APPNAME
+  password: $APPNAME
+EOM
+```
+
 ## Bancolini gem repository
 
 Please be sure that the BAncolini Gem Repository is installed:
