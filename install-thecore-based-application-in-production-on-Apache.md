@@ -8,8 +8,17 @@ done
 
 lxc exec "$CONTAINERNAME" -- sudo -i -u ubuntu
 ```
+# AUTOMATIC MODE
 
-## Ask for APPNAME
+## Download and run the installer
+
+```shell
+bash <(curl -s https://raw.githubusercontent.com/gabrieletassoni/thecore_setup_templates/master/bin/install_in_production)
+```
+
+# MANUAL MODE
+
+## Ask for app name
 
 ```shell
 while [[ $APPNAME == '' ]]
