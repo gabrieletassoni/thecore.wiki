@@ -18,6 +18,8 @@ bash <(curl -s https://raw.githubusercontent.com/gabrieletassoni/thecore_setup_t
 
 # MANUAL MODE
 
+This is a bit harder, since you must know a bit about shell
+
 ## Ask for app name
 
 ```shell
