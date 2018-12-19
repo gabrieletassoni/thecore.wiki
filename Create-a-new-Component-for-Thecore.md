@@ -12,4 +12,4 @@ Then add all the models you need and run the generator:
 rails g thecore:thecorize_models $(basename $(pwd))
 ```
 
-If you add other models, you can rerun the generator as many times you need.
+If you add other models, you can rerun the generator as many times as needed.
