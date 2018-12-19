@@ -9,11 +9,7 @@ echo "Please enter plugin name:";read GEMNAME;rm -rf "$GEMNAME"; rails plugin ne
 Then add all the models you need and run the generator:
 
 ```shell
-rails g thecore:thecorize_models $(basename $(pwd)) [-g gitserver]
+rails g thecore:thecorize_models $(basename $(pwd))
 ```
-
-The -g switch is completely optional.
-
-Replacing gitserver with the full URL to git server.
 
 If you add other models, you can rerun the generator as many times you need.
