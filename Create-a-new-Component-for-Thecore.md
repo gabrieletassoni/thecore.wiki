@@ -4,7 +4,7 @@ Just use the template system provided by rails, it must point to the template fi
 echo "Please enter plugin name:";read GEMNAME;rm -rf "$GEMNAME"; rails plugin new "$GEMNAME" --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
 ```
 
-h2. After creation
+## After creation
 
 Then add all the models you need and run the generator:
 
