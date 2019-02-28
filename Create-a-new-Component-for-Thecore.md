@@ -1,4 +1,4 @@
-Just use the template system provided by rails, it must point to the template file created by me that can reside even on the web
+Just use the template system provided by rails, it must point to the template file created by me here on the web
 
 ```shell
 echo "Please enter plugin name:";read GEMNAME;rm -rf "$GEMNAME"; rails plugin new "$GEMNAME" --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
