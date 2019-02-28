@@ -6,7 +6,6 @@
 		* [Manage Assets](Atomic-Component-Guidelines#assets)
 		* [Deal with Security](Atomic-Component-Guidelines#protect-from-forgery)
 * [Create a Thecore enabled Component](Create-a-new-Component-for-Thecore)
-	* [Create a rails_admin Custom Root Action](Create-rails_admin-Custom-Root-Action)
 	* [Atomic Components Guidelines](Atomic_Component_Guidelines) (If you like to know what that template file does):
 		* [Self Contained](Atomic-Component-Guidelines#self-contained)
 			* [The Mantra](Atomic-Component-Guidelines#self-contained) 
