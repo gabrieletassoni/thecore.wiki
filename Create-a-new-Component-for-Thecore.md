@@ -1,15 +1,14 @@
 Just use the template system provided by rails, it must point to the template file created by me here on the web
 
 ```shell
-echo "Please enter plugin name:";read GEMNAME;rm -rf "$GEMNAME"; rails plugin new "$GEMNAME" --full -m 'https://raw.githubusercontent.com/gabrieletassoni/thecore_thor_scripts/master/new_thecore_plugin.rb'
+source <(curl -s https://raw.githubusercontent.com/gabrieletassoni/thecore_setup_templates/master/bin/create_thecore_component)
 ```
 
 ## After creation
 
-Then add all the models you need and run the generator:
+If you add other models, you can rerun the generator as many times as needed.
 
 ```shell
 rails g thecore:thecorize_models $(basename $(pwd))
 ```
 
-If you add other models, you can rerun the generator as many times as needed.
