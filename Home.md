@@ -1,8 +1,8 @@
 # Thecore Articles
 
-* [Create a Thecore enabled RoR app](Create-a-Thecore-based-RoR-app)
-* [Create a Thecore enabled Component](Create-a-new-Component-for-Thecore)
-* [Install a thecore based application in production on Apache](install-thecore-based-application-in-production-on-Apache)
+* DEV: [Create a Thecore App](Create-a-Thecore-based-RoR-app)
+* DEV: [Create a Thecore Component](Create-a-new-Component-for-Thecore)
+* PROD: [Install a thecore based application in production on Apache](install-thecore-based-application-in-production-on-Apache)
 
 # Useful Articles
  * [rails_admin Notes](rails_admin-Notes)
