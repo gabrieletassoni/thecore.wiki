@@ -1,8 +1,13 @@
-# Thecore Articles
+# Thecore
 
 * DEV: [Create a Thecore App](Create-a-Thecore-based-RoR-app)
 * DEV: [Create a Thecore Component](Create-a-new-Component-for-Thecore)
 * PROD: [Install a thecore based application in production on Apache](install-thecore-based-application-in-production-on-Apache)
+
+# Environments
+
+* [Setup a development environment in Ubuntu](Setup-a-development-environment-in-Ubuntu)
+* [Setup a production environment in Ubuntu](Setup-a-production-environment-in-Ubuntu)
 
 # Useful Articles
  * [rails_admin Notes](rails_admin-Notes)
