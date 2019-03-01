@@ -1,4 +1,4 @@
-# Create a Development environment for Thecore
+# Create a Development environment for Thecore or any other Ruby on Rails webapp.
 
 Thecore is based on Ruby on Rails, with some choices made in order to simplify some procedures.  
 The following commands, based on an **Ubuntu** environment, enables the developer to develop for _Thecore_.
