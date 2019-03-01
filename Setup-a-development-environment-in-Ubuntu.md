@@ -7,7 +7,9 @@ The following commands, based on an **Ubuntu** environment, enables the develope
 
 ### Node, NVM, AVN
 
-_Taken from: [NVM Github](https://github.com/creationix/nvm#installation-and-update)_
+Sources: 
+* [NVM Github](https://github.com/creationix/nvm#installation-and-update)
+* [AVN Github](https://github.com/wbyoung/avn)
 
 ```shell
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
