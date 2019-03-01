@@ -7,13 +7,23 @@ The following commands, based on an **Ubuntu** environment, enables the develope
 
 ### Node, NVM, AVN
 
+_Taken from: [NVM Github](https://github.com/creationix/nvm#installation-and-update)_
+
+```shell
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
+source ~/.bashrc
+nvm ls-remote --lts|grep Latest # To list all available LTS node releases
+nvm install --lts
+npm install --global yarn # to handle JS dependencies in rails projects
+npm install -g avn avn-nvm avn-n # To automatically manage .node-version files in main rails container for Thecore Apps
+avn setup
+```
+
 ### Ubuntu Packages
 
 ```shell
-curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
-echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 sudo apt update
-sudo apt install gnupg2 git-core build-essential postgresql postgresql-contrib libpq-dev libcurl4-gnutls-dev yarn
+sudo apt install gnupg2 git-core build-essential postgresql postgresql-contrib libpq-dev libcurl4-gnutls-dev
 ```
 
 ## Install RVM (Ruby Version Manager)
@@ -45,6 +55,27 @@ sudo service postgresql restart
 
 ## Private repos
 
-If you plan on working with private gem repositories, please follow \[\[Configure Bancolini’s private gem repository on your Computer\]\].
+If you plan on working with private gem repositories, you need to install them:
 
-That’s it! You can now start \[\[Developing a Thecore application\]\] by following direction in the relevant wiki page
+## Dependencies
+
+You need to urlencode the username and password:
+
+```text
+sudo apt install gridsite-clients
+```
+
+## Setup bundle to download from private repo
+
+Say you would use gems from https://gold.alchemic.it/gems
+
+```text
+echo "Please provide gem repo URL (i.e. gold.alchemic.it)";read REPOURL
+echo "Please provide your username";read USERNAME
+echo "Please provide your password";read PASS
+ENCUSER=$(urlencode $USERNAME)
+ENCPASS=$(urlencode %PASS)
+bundle config $REPOURL $ENCUSER:$ENCPASS
+```
+
+Please note that, if the address is https://gold.alchemic.it/gems, you just need to specify gold.alchemic.it when prompted.
