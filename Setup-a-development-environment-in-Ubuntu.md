@@ -57,7 +57,7 @@ sudo service postgresql restart
 
 If you plan on working with private gem repositories, you need to install them:
 
-## Dependencies
+### Dependencies
 
 You need to urlencode the username and password:
 
@@ -65,7 +65,7 @@ You need to urlencode the username and password:
 sudo apt install gridsite-clients
 ```
 
-## Setup bundle to download from private repo
+### Setup bundle to download from private repo
 
 Say you would use gems from https://gold.alchemic.it/gems
 
