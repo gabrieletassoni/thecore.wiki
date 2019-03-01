@@ -16,7 +16,7 @@ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | b
 source ~/.bashrc
 nvm ls-remote --lts|grep Latest # To list all available LTS node releases
 nvm install --lts
-npm install --global yarn # to handle JS dependencies in rails projects
+npm install yarn # to handle JS dependencies in rails projects, may be used with --global
 npm install -g avn avn-nvm avn-n # To automatically manage .node-version files in main rails container for Thecore Apps
 avn setup
 ```
