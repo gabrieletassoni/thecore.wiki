@@ -34,7 +34,8 @@ sudo apt install gnupg2 git-core build-essential postgresql postgresql-contrib l
 gpg2 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 \curl -sSL https://get.rvm.io | bash -s stable
 source ~/.rvm/scripts/rvm
-rvm install 2.6
+RUBY_VERSION=$(curl -s https://cache.ruby-lang.org/pub/ruby/ | sed -nr '1h;1!H;$!d;x;s/.*ruby-([0-9.]+).tar.gz.*/\1/p') #Get version number of latest stable Ruby version
+rvm install $RUBY_VERSION #Install Ruby
 gem install bundler --no-ri --no-rdoc
 gem install rails --no-ri --no-rdoc
 ```
