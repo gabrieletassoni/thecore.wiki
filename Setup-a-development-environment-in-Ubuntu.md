@@ -31,11 +31,13 @@ sudo apt install gnupg2 git-core build-essential postgresql postgresql-contrib l
 ## Install RVM (Ruby Version Manager)
 
 ```text
-gpg2 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+sudo apt install gnupg2
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
 \curl -sSL https://get.rvm.io | bash -s stable
 source ~/.rvm/scripts/rvm
-RUBY_VERSION=$(curl -s https://cache.ruby-lang.org/pub/ruby/ | sed -nr '1h;1!H;$!d;x;s/.*ruby-([0-9.]+).tar.gz.*/\1/p') #Get version number of latest stable Ruby version
-rvm install $RUBY_VERSION #Install Ruby
+echo rvm_autoupdate_flag=2 >> ~/.rvmrc
+RUBY_VERSION=$(wget -qO-  https://cache.ruby-lang.org/pub/ruby/index.txt | tail -n1 | cut -f1) #Get version number of latest stable Ruby version
+rvm install $RUBY_VERSION --default #Install Ruby
 gem install bundler -N
 gem install rails -N
 ```
