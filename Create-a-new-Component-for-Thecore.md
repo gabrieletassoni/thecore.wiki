@@ -9,6 +9,6 @@ source <(curl -s https://raw.githubusercontent.com/gabrieletassoni/thecore_setup
 If you add other models, you can rerun the generator as many times as needed.
 
 ```shell
-rails g thecore:thecorize_models $(basename $(pwd))
+rails app:template LOCATION=https://raw.githubusercontent.com/gabrieletassoni/thecore_setup_templates/master/thecorize_models.rb
 ```
 
