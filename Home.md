@@ -2,6 +2,7 @@
 
 * DEV: [Create a Thecore App](Create-a-Thecore-based-RoR-app)
 * DEV: [Create a Thecore Component](Create-a-new-Component-for-Thecore)
+* DEV: [Auto Complete Associations](Auto-Complete-Associations)
 * PROD: [Install a thecore based application in production on Apache](install-thecore-based-application-in-production-on-Apache)
 
 # Environments
