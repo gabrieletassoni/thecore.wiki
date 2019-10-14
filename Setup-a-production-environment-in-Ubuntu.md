@@ -49,7 +49,7 @@ sudo service postgresql restart
 ## Install Passenger as a bridge between Rails and Apache
 
 ```text
-gem install passenger --no-rdoc --no-ri
+gem install passenger -N
 passenger-install-apache2-module
 ```
 
