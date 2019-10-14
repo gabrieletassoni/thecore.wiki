@@ -94,7 +94,7 @@ Log rotation is important since a lot of data is written into logfiles, without 
 
 ```text
 cat <<EOM | sudo tee /etc/logrotate.d/thecore-apps
-/home/ubuntu/www/rails/*/log/*.log {
+/home/administrator/www/rails/*/log/*.log {
   su ubuntu ubuntu
   daily
   missingok
