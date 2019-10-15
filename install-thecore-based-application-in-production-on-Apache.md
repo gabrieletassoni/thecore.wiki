@@ -1,3 +1,7 @@
+## Prerequisites
+
+Please be sure to have created a [Production Environment](https://github.com/gabrieletassoni/thecore/wiki/Setup-a-production-environment-in-Ubuntu).
+
 ## Download and run the installer
 
 ```shell
