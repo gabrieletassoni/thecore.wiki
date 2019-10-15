@@ -20,7 +20,8 @@ avn setup
 
 ```shell
 sudo apt update
-sudo apt install gnupg2 apache2 git-core build-essential postgresql postgresql-contrib libpq-dev libcurl4-gnutls-dev
+sudo apt install gnupg2 apache2 git-core build-essential postgresql postgresql-contrib libpq-dev libcurl4-gnutls-dev gridsite-clients
+
 ```
 ## Install RVM (Ruby Version Manager)
 
